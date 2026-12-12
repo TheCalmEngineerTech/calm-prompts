@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@TheCalmEngineerTech"><img src="https://img.shields.io/badge/YouTube-The%20Calm%20Engineer-ff6b4a" alt="YouTube"></a>
-  <img src="https://img.shields.io/badge/templates-11-0e9488" alt="11 templates">
+  <img src="https://img.shields.io/badge/templates-24-0e9488" alt="24 templates">
   <img src="https://img.shields.io/badge/works%20with-Claude%20·%20ChatGPT%20·%20Gemini-0e9488" alt="Works with any model">
   <img src="https://img.shields.io/badge/license-MIT-64748b" alt="MIT">
 </p>
 
-**Calm Prompts** is a small, copy-paste library of prompt templates for real work: coding, debugging, reviews, learning, emails, summaries, data, research, decisions, interviews and app system prompts. Each one is built from the same 6 parts, and each says *why* it works.
+**Calm Prompts** is a copy-paste library of 24 prompt templates for real work: 11 general ones (learning, emails, summaries, data, research, decisions, interviews, app system prompts) and 13 for coding and AI coding agents. Each one is built from the same 6 parts, and each says *why* it works.
 
 ---
 
@@ -72,6 +72,28 @@ Same model. The second one gets an email you can actually send.
 | 9 | Make a decision | [templates/09-make-a-decision.md](templates/09-make-a-decision.md) |
 | 10 | Interview prep | [templates/10-interview-prep.md](templates/10-interview-prep.md) |
 | 11 | System prompt for an app | [templates/11-system-prompt.md](templates/11-system-prompt.md) |
+
+## Coding prompts (13 more)
+
+For chat assistants **and** AI coding agents that edit your repo (Claude Code, Cursor, Copilot, Codex). Full list in **[coding/](coding/README.md)**.
+
+| # | Use case | File |
+|---|---|---|
+| 1 | Add a feature to an existing codebase (agent, plan first) | [coding/01-add-feature-agent.md](coding/01-add-feature-agent.md) |
+| 2 | Write tests | [coding/02-write-tests.md](coding/02-write-tests.md) |
+| 3 | Refactor safely | [coding/03-refactor.md](coding/03-refactor.md) |
+| 4 | Understand an unfamiliar codebase | [coding/04-explain-codebase.md](coding/04-explain-codebase.md) |
+| 5 | Write or fix SQL | [coding/05-sql.md](coding/05-sql.md) |
+| 6 | Make code faster | [coding/06-performance.md](coding/06-performance.md) |
+| 7 | Security review | [coding/07-security-review.md](coding/07-security-review.md) |
+| 8 | Migrate / upgrade versions | [coding/08-migrate.md](coding/08-migrate.md) |
+| 9 | Design before coding | [coding/09-design-plan.md](coding/09-design-plan.md) |
+| 10 | Commit message + PR description | [coding/10-commit-and-pr.md](coding/10-commit-and-pr.md) |
+| 11 | Shell, regex, one-off scripts | [coding/11-shell-regex.md](coding/11-shell-regex.md) |
+| 12 | Project rules file (CLAUDE.md / AGENTS.md) | [coding/12-project-rules-file.md](coding/12-project-rules-file.md) |
+| 13 | Infra: Terraform, Docker, Kubernetes, CI | [coding/13-infra.md](coding/13-infra.md) |
+
+**7 habits for coding prompts:** paste the real code and error · say your versions · point to an example in your repo · plan first for big changes · one change per prompt · define done as a passing test · ask what it's unsure about.
 
 ## What still works (2026)
 
